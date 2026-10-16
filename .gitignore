@@ -13,3 +13,10 @@ config.json
 # OS / editor
 .DS_Store
 *.swp
+
+# Skills Rundesk adds (managed by Rundesk)
+/.agents/skills/using-python
+/.agents/skills/naming-software-terms
+/.claude/skills/using-python
+/.claude/skills/naming-software-terms
+# End of the skills Rundesk adds

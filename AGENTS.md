@@ -19,7 +19,7 @@ when adding or reorganizing a published catalog.
 
 1. Read `.ai/BRIEF.md`, `.ai/CODEMAP.md`, and `.ai/MEMORY.md`, then read every file you will edit.
 2. Load the smallest complete set of applicable runtime skills. Use `writing-skills` for bundled
-   skills, `naming-grammar-conventions` before choosing or changing recurring or cross-layer terms,
+   skills, `naming-software-terms` before choosing or changing recurring or cross-layer terms,
    and `managing-github` for pull requests or releases.
 3. Inspect `git status` and the relevant diff before editing. Preserve other people's changes and
    do not assume an unfamiliar file is disposable.
