@@ -18,9 +18,18 @@ when adding or reorganizing a published catalog.
 ## Before you work
 
 1. Read `.ai/BRIEF.md`, `.ai/CODEMAP.md`, and `.ai/MEMORY.md`, then read every file you will edit.
-2. Load the smallest complete set of applicable runtime skills. Use `writing-skills` for bundled
-   skills, `naming-software-terms` before choosing or changing recurring or cross-layer terms,
-   and `managing-github` for pull requests or releases.
+2. Load every skill the work calls for — all of them, in one pass, before editing; after a
+   compaction, load them again.
+
+   | The work | Load |
+   |---|---|
+   | Any Python — the client, its entry point and the tests | `using-python` |
+   | A test, or any change in behavior | `testing-code` |
+   | A bundled skill | `writing-skills` |
+
+   The table is the floor, not the list — the descriptions cover what it omits. Also load
+   `naming-software-terms` before choosing or changing recurring or cross-layer terms, and
+   `managing-github` for pull requests or releases.
 3. Inspect `git status` and the relevant diff before editing. Preserve other people's changes and
    do not assume an unfamiliar file is disposable.
 4. Search before adding logic, terminology, tests, or documentation. Reuse, extend, or refactor the
